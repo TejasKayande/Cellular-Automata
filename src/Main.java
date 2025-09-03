@@ -5,7 +5,8 @@ public class Main {
 
     private static JFrame frame = new JFrame();
     // private static JPanel panel = new LangtonsAnt();
-    private static JPanel panel = new GameOfLife();
+    // private static JPanel panel = new GameOfLife();
+    private static JPanel panel = new FallingSand();
 
     public static void main(String args[]) {
 
